@@ -14,7 +14,9 @@ Dibuja entradas, un área libre de reunión y otra sombreada para sentarse.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2308/actions).
 
